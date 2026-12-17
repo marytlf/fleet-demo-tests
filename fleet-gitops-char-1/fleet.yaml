@@ -1,6 +1,5 @@
 defaultNamespace: srr-test
 helm:
-  repo: https://charts.rancher.io
-  chart: rancher-supportability-review-crd
+  chart: oci://registry.suse.com/rancher/catalog/rancher-supportability-review-crd
   releaseName: srr-crd
   version: "110.0.3+up0.1.11"
