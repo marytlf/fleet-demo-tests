@@ -1,7 +1,7 @@
 apiVersion: fleet.cattle.io/v1alpha1
 kind: HelmOp
 metadata:
-  name: srr-no-ns-1
+  name: srr-no-ns
   namespace: fleet-default
 spec:
   helm:
