@@ -1,0 +1,12 @@
+apiVersion: fleet.cattle.io/v1alpha1
+kind: HelmOp
+metadata:
+  name: srr-no-ns
+  namespace: fleet-default
+spec:
+  helm:
+    releaseName: srr-crd
+    repo: oci://registry.suse.com/rancher/catalog/rancher-supportability-review-crd
+    version: 110.0.3+up0.1.11
+  targets:
+    - clusterName: mary-ds-cluster-01
