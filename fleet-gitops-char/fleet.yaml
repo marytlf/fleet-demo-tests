@@ -1,0 +1,5 @@
+defaultNamespace: longhorn-system
+helm:
+  chart: oci://registry.suse.com/rancher/catalog/longhorn-crd
+  releaseName: longhorn-crd
+  version: "110.1.1+up1.12.2"
